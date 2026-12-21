@@ -22,7 +22,7 @@ It can run in three ways. All three use the same code:
 
 ### Fleet role: `HOST_PROCESS_TOOL`
 
-In Don Victor's Victorious fleet, BakerPi Installer is classed as **`HOST_PROCESS_TOOL`**. It is a process on a host machine (PC or Pi) that serves localhost HTTP and has command-line entry points. Its only outbound link is to the Pi, over SSH (usually over USB RNDIS/OTG). It is **not** a service inside a Pi payload, and it is **not** a mobile app. No Android APK exists; the only Android option is the PWA (see §3.13).
+In the Victorious fleet, BakerPi Installer is classed as **`HOST_PROCESS_TOOL`**. It is a process on a host machine (PC or Pi) that serves localhost HTTP and has command-line entry points. Its only outbound link is to the Pi, over SSH (usually over USB RNDIS/OTG). It is **not** a service inside a Pi payload, and it is **not** a mobile app. No Android APK exists; the only Android option is the PWA (see §3.13).
 
 ---
 
