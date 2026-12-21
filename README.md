@@ -309,7 +309,7 @@ How-to for every feature: [docs/MANUAL.md](docs/MANUAL.md) (rendered in the app'
 
 ### Place in the Victorious fleet
 
-BakerPi Installer is a **host-side desktop/CLI tool** in Victorious's Victorious fleet. It is not a service running inside a Pi payload and not a mobile app. The same codebase has three entry points:
+BakerPi Installer is a **host-side desktop/CLI tool** in the Victorious fleet. It is not a service running inside a Pi payload and not a mobile app. The same codebase has three entry points:
 
 - `server.py` / `run_pc.*` / `run_ondevice.sh`: a FastAPI server exposing an HTTP web UI and JSON API (default port `8080`, change with `--server-port`).
 - `launcher.py` / `run_app.*`: the same server run in-process and shown in a native pywebview window. It binds `127.0.0.1` only and picks a free port starting at `8080` unless `--server-port` is given.
