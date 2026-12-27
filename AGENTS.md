@@ -15,7 +15,11 @@ Shared fleet standard: [victorious-fleet CLAUDE.md](https://github.com/Victoriou
 
 Concrete work an agent can pick up. Re-check the default branch, open pull requests, and these sources before starting, because another agent may already be on the item.
 
-- No open issue is filed. Read `ROADMAP.md`, `README.md` and the open pull requests, then pick the next unfinished item recorded there and name it in your pull request.
+- 1: Multi-device targeting (from `ROADMAP.md`)
+- 2: Fleet install profiles (from `ROADMAP.md`)
+- 3: Device inventory + status dashboard (from `ROADMAP.md`)
+- 4: Config sync / drift detection (from `ROADMAP.md`)
+- 5: Headless / unattended provisioning (from `ROADMAP.md`)
 
 ## Fleet rules for coding agents
 
